@@ -1,0 +1,14 @@
+{
+  "sites": [
+    {
+      "api": "./映匣_红果通用版-v1.0.7.js",
+      "ext": "",
+      "filterable": 1,
+      "key": "hongguo",
+      "name": "红果短剧",
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    }
+  ]
+}
